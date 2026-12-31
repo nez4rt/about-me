@@ -1,5 +1,5 @@
 /* ==========================================================================
-   RYOKU INTERACTIVE CORE SCRIPT — NAZWAR 1.0 AMATERASU
+   RYOKU INTERACTIVE CORE SCRIPT — NAZWAR 1.0
    Hand-crafted for power and beauty. / 力と美のために
    ========================================================================== */
 
@@ -146,7 +146,7 @@ function initInteractiveDossier() {
     },
     hyprland: {
       badge: "Edition 02 // Wayland Compositor",
-      title: "Hyprland Amaterasu",
+      title: "Hyprland",
       summary: "Dynamic tiling Wayland compositor engineered for fluid animation, zero latency, and keyboard-centric efficiency. Paired with Waybar, Rofi-Wayland, and Dunst.",
       command: "git clone https://github.com/nez4rt/hyprland-config.git ~/.config/hypr",
       specs: [
@@ -166,7 +166,7 @@ function initInteractiveDossier() {
         { k: "Editor Core", v: "Neovim 0.10+ (Lua 5.1)" },
         { k: "Package Mgr", v: "folke/lazy.nvim" },
         { k: "Language Serv", v: "rust-analyzer, clangd, pyright" },
-        { k: "Color Palette", v: "Gruvbox / Amaterasu Void" },
+        { k: "Color Palette", v: "Gruvbox / Void" },
         { k: "Startup Time", v: "18.4ms (72 plugins loaded)" }
       ]
     }
@@ -279,7 +279,7 @@ function initInteractiveCLI() {
 <span style="color:#f2f2f0;"> | . \`  |/ _ \\|_  /\\ \\ /\\ / // _\` | '__|</span>
 <span style="color:#f2f2f0;"> | |\\   |  __/ / /  \\ V  V /| (_| | |   </span>
 <span style="color:#9da1ab;"> |_| \\_|\\___|/___|  \\_/\\_/  \\__,_|_|   </span>
-  <span style="color:#e5a93c;">力と美のために</span> · <em>Nazwar 1.0 Amaterasu</em>
+  <span style="color:#e5a93c;">力と美のために</span> · <em>Nazwar 1.0</em>
 `;
 
   const commands = {
@@ -378,11 +378,11 @@ low-level tuning, Wayland compositors, custom CLI utilities, and dotfiles craft.
     const matrixLine = document.createElement('div');
     matrixLine.className = 'term-line';
     matrixLine.style.color = '#52b788';
-    matrixLine.innerHTML = 'Connecting to Amaterasu core stream...<br>';
+    matrixLine.innerHTML = 'Connecting to core stream...<br>';
     output.appendChild(matrixLine);
 
     let count = 0;
-    const glyphs = '0123456789ABCDEFﾊﾐﾋｰｳｼﾅﾓﾆｻﾜﾂｵﾘｱﾎﾃﾏｹﾒｴｶｷﾑﾕﾗｾﾈｽﾀﾇﾍ力技美天照';
+    const glyphs = '0123456789ABCDEFﾊﾐﾋｰｳｼﾅﾓﾆｻﾜﾂｵﾘｱﾎﾃﾏｹﾒｴｶｷﾑﾕﾗｾﾈｽﾀﾇﾍ力技美';
     const interval = setInterval(() => {
       let row = '';
       for (let i = 0; i < 48; i++) {

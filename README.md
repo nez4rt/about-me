@@ -1,4 +1,4 @@
-# Nazwar 1.0 Amaterasu · 力
+# Nazwar 1.0 · 力
 
 > **「力と美のために」** — *Hand-crafted for power, speed, and beauty.*
 
@@ -74,7 +74,7 @@ The space is designed around an editorial, high-craft system aesthetic featuring
 ```
 about-me/
 ├── index.html        # Semantic markup & section hierarchy
-├── style.css         # Amaterasu design system & responsive queries
+├── style.css         # Design system & responsive queries
 ├── script.js         # Terminal simulation, dossier sheet, spine nav, & noise
 ├── pp.jpeg           # Profile avatar
 ├── assets/
@@ -114,5 +114,5 @@ Or serve with any lightweight static server (e.g., Python `http.server`, VS Code
 ---
 
 <p align="center">
-  <sub>© 2026 Nazwar · Built from one source of truth · Amaterasu Edition · 力と美のために</sub>
+  <sub>© 2026 Nazwar · Built from one source of truth · 力と美のために</sub>
 </p>
